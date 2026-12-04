@@ -1,0 +1,25 @@
+{
+  "name": "scam-checker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Grok-powered scam checker. Paste a suspicious message, get a verdict, red flags and next steps.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test": "node scripts/test.mjs",
+    "artifacts": "node scripts/artifacts.mjs"
+  },
+  "dependencies": {
+    "next": "^16.5.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "playwright": "^1.55.0",
+    "typescript": "^5.9.0"
+  }
+}
