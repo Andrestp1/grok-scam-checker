@@ -21,7 +21,7 @@ Built with [Grok](https://x.ai) by [@AndresToledoUS](https://x.com/AndresToledoU
 | `lib/demo.ts` | **Demo mode**: a transparent, rules-based analyzer (about 30 readable regex rules plus link checks). Used automatically when no key is set, and as an opt-in fallback if the Grok call fails. Always labeled "Demo mode" in the UI. |
 | `components/Checker.tsx` | The UI: input, 6 clickable examples, result card, highlighted phrases. |
 
-**Privacy:** nothing is stored. No database, no cookies, no analytics, no `localStorage`, and the server never logs message content. In Grok mode the message is sent to the xAI API only to produce the result (the request sets no storage flag, but see xAI's own data policy).
+**Privacy:** nothing is stored. No database, no cookies, no analytics, no `localStorage`, and the server never logs message content. In Grok mode the message is sent to the xAI API only to produce the result (see xAI's own data and retention policy).
 
 ## Run it locally
 
